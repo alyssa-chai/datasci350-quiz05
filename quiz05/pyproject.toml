@@ -1,0 +1,25 @@
+[project]
+name = "quiz05"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "a1yssachai", email = "alyssa.chai@emory.edu" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "dask>=2026.11.0",
+    "duckdb>=2.0.1",
+    "ipykernel>=7.4.0",
+    "joblib>=1.6.0",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+]
+
+[project.scripts]
+quiz05 = "quiz05:main"
+
+[build-system]
+requires = ["uv_build>=0.13.11,<0.14.0"]
+build-backend = "uv_build"
